@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.stocks.dailyepisodal.retry</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>/Users/manohar/Projects/Stocks/scripts/run_daily_episodal_unlock_retry.sh</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/Users/manohar/Projects/Stocks</string>
+	<key>StartInterval</key>
+	<integer>120</integer>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>60</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/manohar/Library/Logs/com.stocks.dailyepisodal.retry.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/manohar/Library/Logs/com.stocks.dailyepisodal.retry.err.log</string>
+</dict>
+</plist>

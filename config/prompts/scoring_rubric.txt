@@ -1,0 +1,56 @@
+SCORING RUBRIC AND RULES (PLACEHOLDER)
+
+Replace this file with your own rules and scoring scheme. The content here is only an example.
+
+
+
+
+----------------------------------------------------------------------
+Example structure (you can keep or change this as you like):
+
+
+Equity Analysis Knowledge Manifest v2.2
+Domain: General Equity Analysis
+
+Logic Type: Growth-at-Reasonable-Price (GARP) + Strategic Allocation
+
+
+• EQUITY-001 (Operational Scale): IF Volume_Growth > 25% AND Unit_Operating_Cost == 'Decreasing' THEN FLAG_MOAT_STRENGTHENING.
+
+• EQUITY-002 (Quality Growth): IF Revenue_CAGR > 30% AND Operating_Cash_Flow_to_Sales > 35% THEN SCORE_AS_HIGH_QUALITY.
+
+• EQUITY-003 (Strategic Experiment): IF Entry_Barrier_Reduced (e.g. Free Shipping) AND New_Customer_Acquisition > Historical_Peak THEN CONFIRM_PRODUCT_MARKET_FIT.
+
+• EQUITY-012 (Margin Compression): IF Volume_Growth == 'High' AND Unit_Profit_Margin == 'Decreasing' THEN PROFITABILITY_CONCERN.
+
+
+• EQUITY-004 (Intrinsic Floor): IF Market_Price < DCF_Intrinsic_Value THEN GENERATE_BUY_SIGNAL.
+
+• EQUITY-007 (Valuation Ceiling): IF Market_Price > (1.2 * DCF_Intrinsic_Value) THEN WAIT_FOR_CORRECTION.
+
+• EQUITY-011 (The Guidance Trap): IF Current_Quarter == 'Beat' AND Next_Quarter_Guidance == 'In-Line' AND Valuation == 'High' THEN VALUATION_RESET_RISK.
+
+
+• EQUITY-006 (Strategic Capex): IF Capex_Increase > 50% AND Monetization_Path == 'Identified' THEN OPPORTUNISTIC_BUY_ON_DIP.
+
+• EQUITY-008 (Relative Alpha): IF Sector == 'Low_Growth' THEN SELECT_VALUATION_LEADER (e.g. lowest P/E).
+
+• EQUITY-009 (High-Risk Exclusion): IF Sentiment == 'High_Risk' OR Execution_Uncertainty == 'High' THEN EXCLUDE_FROM_PORTFOLIO.
+
+• EQUITY-010 (The Dilution Trap): IF Significant_Share_Issuance AND Purpose == 'Unclear' THEN SHORT_TERM_SELL_OFF_RISK.
+
+• EQUITY-005 (Optionality): IF Macro_Catalyst == 'Potential_Positive' AND Fundamental_Valuation == 'Attractive' THEN APPLY_UPSIDE_WEIGHTING.
+
+
+
+Scoring guidelines:
+If rule evalaution is positive for investing , assign +1 score to this evaluation.
+If rule evalaution is negative for investing , assign -2 score to this evaluation.
+If rule evalaution is neutral for investing , assign 0 score to this evaluation.
+
+
+
+Total score:
+ 
+total_score for a ticker  = Sum of scores of all rules
+

@@ -1,0 +1,9 @@
+# Workflow configuration
+output_dir: output
+save_intermediate: true
+
+# Optional: path to tickers Excel. If omitted, uses latest data/*.xlsx
+tickers_excel_path: data/kiplinger_2026-03-02.xlsx
+
+# Score threshold for Candidates sheet (step 6/8)
+score_threshold: 6

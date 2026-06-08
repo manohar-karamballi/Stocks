@@ -1,0 +1,31 @@
+SCORING RUBRIC AND RULES (PLACEHOLDER)
+
+Replace this file with your own rules and scoring scheme. The content here is only an example.
+
+----------------------------------------------------------------------
+Example structure (you can keep or change this as you like):
+
+Rules:
+- Rule1: <describe the first rule you want to apply to every ticker>
+- Rule2: <describe the second rule>
+- Rule3: <describe the third rule>
+
+Scoring guidelines:
+- For each rule, define the numeric scale and what different values mean.
+  Example:
+  - Rule1: score from -2 to +2 (negative = negative signal, positive = positive signal).
+  - Rule2: score from 0 to 5.
+  - Rule3: score from 0 to 100.
+
+Total score:
+- Clearly describe how total_score should be computed from the per-rule scores.
+  Example:
+  - total_score = Rule1 + Rule2 + (Rule3 / 20)
+  - or any other formula you prefer.
+
+Important:
+- Use stable rule identifiers (e.g. "Rule1", "Rule2", or descriptive IDs) and keep them consistent over time.
+- The model will return a JSON object where:
+  - "rules" is a map from rule identifier to numeric score.
+  - "total_score" is the final numeric score per ticker, following the formula you describe here.
+

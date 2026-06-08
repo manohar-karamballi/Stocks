@@ -1,0 +1,20 @@
+Wait_SURGING:
+  vcp: false
+  ep: false
+  vcp_entry: false
+  ep_entry: false
+Wait_PRICE_FALLING:
+  vcp: false
+  ep: false
+  vcp_entry: false
+  ep_entry: false
+WAIT_IN_RANGE:
+  vcp: true
+  ep: true
+  vcp_entry: true
+  ep_entry: true
+Swing lost:
+  vcp: false
+  ep: false
+  vcp_entry: false
+  ep_entry: false

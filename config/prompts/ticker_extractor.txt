@@ -1,0 +1,10 @@
+From the following text, extract all stock tickers and their earnings dates.
+The text is from an earnings calendar. Identify each company's stock symbol (ticker) and the date on which they will announce quarterly results.
+
+Respond with ONLY a valid CSV. No other prose or explanation.
+Use this exact header: ticker,company,date
+Use YYYY-MM-DD for dates where possible; if only a weekday is given, use that weekday name.
+One row per ticker.
+
+Text:
+{{raw_text}}

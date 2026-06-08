@@ -1,0 +1,13 @@
+# Scraper configuration
+
+# Supported scraper sites and their base URLs.
+sites:
+  kiplinger:
+    url: "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+  nasdaq:
+    url: "https://www.nasdaq.com/market-activity/earnings"
+
+# Network behaviour for all scrapers.
+timeout_seconds: 30
+retries: 3
+delay_between_retries_seconds: 2

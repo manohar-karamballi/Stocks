@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.stocks.dailyepisodal.pm</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>/Users/manohar/Projects/Stocks/scripts/run_daily_episodal_launch.sh</string>
+		<string>pm</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/Users/manohar/Projects/Stocks</string>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Hour</key>
+		<integer>13</integer>
+		<key>Minute</key>
+		<integer>30</integer>
+	</dict>
+	<key>RunAtLoad</key>
+	<false/>
+	<key>ThrottleInterval</key>
+	<integer>120</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/manohar/Library/Logs/com.stocks.dailyepisodal.pm.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/manohar/Library/Logs/com.stocks.dailyepisodal.pm.err.log</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>DAILY_JOBS_TZ</key>
+		<string>America/New_York</string>
+		<key>EP_WATCHLIST_XLSX</key>
+		<string>/Users/manohar/Projects/Stocks/data/Stocks.xlsx</string>
+	</dict>
+</dict>
+</plist>

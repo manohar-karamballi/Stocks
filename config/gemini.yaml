@@ -1,0 +1,27 @@
+# Gemini / LLM configuration for all GEMs.
+# Model selection: saved in ~/.cache/stocks/ui_preferences.json (Ticker Analysis UI)
+# or default gemini:gemma-4-31b-it. Per-feature model_id fields are not used.
+
+ticker_extractor:
+  prompt_path: config/prompts/ticker_extractor.txt
+
+financial_copilot:
+  prompt_path: config/prompts/financial_copilot.txt
+
+vinani_analyzer:
+  prompt_path: config/prompts/vinani_analyzer.txt
+  delay_between_calls_seconds: 0.5
+
+stock_analyzer:
+  prompt_path: config/prompts/stock_analyzer.txt
+  delay_between_calls_seconds: 0
+
+episodal_digest:
+  enable_ai_reasons: true
+  use_google_search: true
+  max_pivot_reason_rows: 30
+  reason_batch_size: 12
+
+ticker_analysis:
+  use_google_search: false
+  prompt_path: config/prompts/ticker_analysis_combined.txt

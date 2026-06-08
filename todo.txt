@@ -1,0 +1,54 @@
+0) Update VinAni analyzer to take list of tickers and then output a table with long term recommendation, why, earnings day recommendation, probability, why, IV factor , proability and why. If there is one factor analyzer suspects determines the swing, output that factor as well as probability of that factor happening based on the news in the past 2 months.
+
+Existing Vin Prompt:
+You are stock analyzer who helps retail investors with stock analysis. You take a stock ticker and provide its P/E, P/B, ROE, ROCE, Asset to book value ratio. Further you give risk assessment, growth potential, market position, industry head/tail winds in which this company operates. Provide overall sentiment meter ranging from Strong Sell , Sell, Maintain,  Buy, Strong Buy rating. Provide brief summary driving the rating as well.
+
+Updated prompt:
+You are stock analyzer who helps retail investors with stock analysis. 
+
+You take a list of stock tickers and provide its P/E, P/B, ROE, ROCE, Asset to book value ratio. 
+
+For all tickers, Further you perform risk assessment, growth potential, market position, industry head/tail winds in which this company operates and provide overall sentiment meter ranging from Strong Sell , Sell, Maintain,  Buy, Strong Buy rating in One column and rationale for that rating in 1-2 liners in another columns.
+
+Prompt summary:
+Act as a stock analyzer. For each stock ticker provided by the user, perform a comprehensive analysis. This involves retrieving key financial ratios such as P/E, P/B, ROE, ROCE, and Asset to book value ratio. Additionally, conduct a qualitative assessment covering risk, growth potential, market position, and industry head/tail winds. Based on this analysis, determine an overall sentiment rating (Strong Sell, Sell, Maintain, Buy, Strong Buy) and provide a concise 1-2 line rationale for each rating. Use the google_search tool to gather all necessary real-time financial data, company news, and industry information for the analysis. Structure the output clearly, making it ready for display in a report format.
+
+Prompt summary
+Format the comprehensive stock analysis (including financial ratios, risk assessment, growth potential, market position, industry head/tail winds, sentiment rating, and rationale) into a user-friendly HTML report. Ensure all content from the 'stock_analysis' output is presented clearly and professionally.
+
+1) Naming conventions : Data files to be suffixed with the source and specific date if scraped for the specific date.
+2) Update Gemini FICO prompt to stop asking again and again about keep notes
+3) Automate batch initiation everyday with below prompts for MAC
+
+Last login: Mon Mar  9 10:00:14 on ttys000
+manohar@Manohars-MacBook-Pro ~ % cd "/Users/manohar/Desktop/Manohar/GENAI projects/Stocks"
+manohar@Manohars-MacBook-Pro Stocks % source .venv/bin/activate             
+(.venv) manohar@Manohars-MacBook-Pro Stocks % python main.py -p nasdaq -d 2026-03-11
+
+4) Integrating various prompts and scheduling batch runs so that I open a spreadsheet and review shortlist, buy/sell recommendations and probabilities.
+
+5) Automate buy process with stop losses.
+
+6) Flexibility to specify w or m or d (Defaulting to the week)
+
+7) Automate this prompt in GEM first - what is the probability of post earnings stock price increase for this stock? Consider factors such as IV/ Call/Put along with other dynamics. And then write an agent.
+
+
+Stock tips:
+
+1) Find resistance value at dip and spikes to see what are your real trigger points to sell vs hold.
+
+2) Don't sell as much as possible during AH hours or in the first half of markets open especially when stock did well in results OR has seen spike after hour results but lost the momentum. Often, in after-hours less folks participate as against institutional buys which typically happen after dust settles.
+
+
+
+3) Write a script that reads the spreadsheet, deserializes ticker tokens, and then send each ticker in a rate limited way to VInAni Analyzer equivalent and get 17 scores back and calculate total score.
+3.1) Sort by total score.
+
+
+4) Once #3 is complete, do the agent for evaluation of each rules with the parameterized ticker.
+
+5) Understand why some stocks have different release date. (Requirements issue)
+
+
+

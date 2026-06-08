@@ -1,0 +1,36 @@
+# Ticker_Analysis tab workflow (run_ticker_analysis.py)
+spreadsheet_path: data/Stocks.xlsx
+sheet_name: Ticker_Analysis
+# Archive tab for Swing lost tickers (removed from sheet_name after each batch)
+swing_lost_sheet_name: Swing lost
+
+# Minimum single-day move (close vs prior close) to count as a spike
+spike_min_pct: 10.0
+
+# Steps 2a–2e run only after this many NYSE trading sessions after spike date
+min_business_days_after_spike: 2
+
+# Wait_PRICE_FALLING / WAIT_IN_RANGE: drawdown vs spike-day CLOSE (fall_wait_pct / fall_swing_lost_pct)
+fall_wait_pct: 10.0
+fall_swing_lost_pct: 20.0
+# Swing lost: drawdown vs spike-day HIGH >= spike day's % (close vs prior close) AND
+#   current is below swing_lost_min_above_pre_spike_pct above pre-spike close
+swing_lost_min_above_pre_spike_pct: 8.0
+# Price % change column: % vs pre_spike_close (day before spike)
+
+# Wait_SURGING / Wait_PRICE_FALLING: run VCP/EP only if last N closes within stabilize_pct of their midpoint
+stabilize_pct: 3.0
+stabilize_sessions: 2
+
+# Yahoo daily history window
+history_period: 2y
+
+# Seconds between tickers (Yahoo + optional Gemini)
+delay_between_tickers_seconds: 0.35
+
+# Delayed EP entry (programmatic rules; Gemini ep_entry is fallback when data missing)
+delayed_ep_min_drawdown_pct: 12.0
+delayed_ep_max_drawdown_pct: 20.0
+delayed_ep_max_volume_ratio: 0.30
+delayed_ep_base_pct: 3.0
+delayed_ep_base_min_sessions: 2
